@@ -1,0 +1,42 @@
+<scroll-view scroll-y class="ai-page">
+  <view class="page-header"><view class="kicker">AI QUICK DECISION</view><text class="page-title">AI 快速决策</text></view>
+  <view class="step-bar">
+    <view class="step {{step >= 1 ? 'step-active' : ''}}"><text>1.输入</text></view>
+    <view class="step-line {{step >= 2 ? 'step-line-active' : ''}}"></view>
+    <view class="step {{step >= 2 ? 'step-active' : ''}}"><text>2.分析</text></view>
+    <view class="step-line {{step >= 3 ? 'step-line-active' : ''}}"></view>
+    <view class="step {{step >= 3 ? 'step-active' : ''}}"><text>3.确认</text></view>
+  </view>
+  <view wx:if="{{step === 1}}" class="step-content">
+    <view class="divider"></view>
+    <text class="form-label">决策标题 *</text>
+    <input class="form-input" value="{{title}}" placeholder="输入决策标题" data-field="title" bindinput="onInput" />
+    <text class="form-label">决策描述</text>
+    <textarea class="form-textarea" value="{{description}}" placeholder="描述决策背景和内容" data-field="description" bindinput="onInput" maxlength="500" />
+    <view class="btn-primary" bindtap="onStartAnalysis">开始分析</view>
+  </view>
+  <view wx:if="{{step === 2}}" class="step-content analyzing">
+    <view class="divider"></view>
+    <view class="loading-spinner"></view>
+    <text class="analyzing-text">AI 正在分析您的决策...</text>
+    <text class="analyzing-sub">这可能需要几秒钟</text>
+  </view>
+  <view wx:if="{{step === 3}}" class="step-content">
+    <view class="divider"></view>
+    <ai-analysis-card analysis="{{analysis}}" />
+    <text class="form-label">重要程度</text>
+    <view class="severity-group">
+      <view class="severity-item {{severity === '重大' ? 'severity-major-active' : ''}}" data-value="重大" bindtap="onSeverityChange">重大</view>
+      <view class="severity-item {{severity === '重要' ? 'severity-important-active' : ''}}" data-value="重要" bindtap="onSeverityChange">重要</view>
+      <view class="severity-item {{severity === '一般' ? 'severity-normal-active' : ''}}" data-value="一般" bindtap="onSeverityChange">一般</view>
+    </view>
+    <text class="form-label">负责人</text>
+    <input class="form-input" value="{{owner}}" placeholder="负责人姓名" data-field="owner" bindinput="onInput" />
+    <text class="form-label">复盘日期</text>
+    <picker mode="date" value="{{review_date}}" bindchange="onDateChange"><view class="form-picker">{{review_date || '选择复盘日期'}}</view></picker>
+    <view class="form-actions">
+      <view class="btn-outline" bindtap="onRetry">重新分析</view>
+      <view class="btn-primary" bindtap="onConfirm">确认创建</view>
+    </view>
+  </view>
+</scroll-view>

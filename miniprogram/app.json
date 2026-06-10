@@ -1,0 +1,33 @@
+{
+  "pages": [
+    "pages/archive/archive",
+    "pages/review/review",
+    "pages/insights/insights",
+    "pages/search/search",
+    "pages/settings/settings",
+    "pages/create-decision/create-decision",
+    "pages/ai-decision/ai-decision",
+    "pages/quick-record/quick-record",
+    "pages/decision-detail/decision-detail",
+    "pages/do-review/do-review"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#F7F5EF",
+    "navigationBarTitleText": "决策帮",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#F7F5EF"
+  },
+  "tabBar": {
+    "color": "#8A8D91",
+    "selectedColor": "#173F8F",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "white",
+    "list": [
+      { "pagePath": "pages/archive/archive", "text": "档案", "iconPath": "images/archive.png", "selectedIconPath": "images/archive-active.png" },
+      { "pagePath": "pages/review/review", "text": "待复盘", "iconPath": "images/review.png", "selectedIconPath": "images/review-active.png" },
+      { "pagePath": "pages/insights/insights", "text": "洞察", "iconPath": "images/insights.png", "selectedIconPath": "images/insights-active.png" },
+      { "pagePath": "pages/search/search", "text": "搜索", "iconPath": "images/search.png", "selectedIconPath": "images/search-active.png" },
+      { "pagePath": "pages/settings/settings", "text": "设置", "iconPath": "images/settings.png", "selectedIconPath": "images/settings-active.png" }
+    ]
+  }
+}

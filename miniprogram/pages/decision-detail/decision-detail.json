@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "决策详情",
+  "usingComponents": {
+    "ai-analysis-card": "/components/ai-analysis-card/ai-analysis-card"
+  }
+}

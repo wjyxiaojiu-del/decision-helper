@@ -1,0 +1,6 @@
+.filter-bar { display: flex; white-space: nowrap; margin-bottom: 28rpx; padding: 4rpx 0; }
+.filter-item { display: inline-block; padding: 10rpx 28rpx; margin-right: 16rpx; font-size: 24rpx; font-weight: 500; color: #565960; border-radius: 20rpx; border: 1rpx solid #E4E0D7; background: #FFFFFF; }
+.filter-active { background: #173F8F; color: #FFFFFF; border-color: #173F8F; }
+.loading-tip { text-align: center; padding: 32rpx; font-size: 24rpx; color: #8A8D91; }
+.empty-icon-wrap { width: 120rpx; height: 120rpx; background: #F7F5EF; border-radius: 24rpx; display: flex; align-items: center; justify-content: center; margin-bottom: 32rpx; }
+.empty-icon-text { font-size: 56rpx; }

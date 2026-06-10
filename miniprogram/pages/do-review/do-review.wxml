@@ -1,0 +1,34 @@
+<scroll-view scroll-y class="review-page">
+  <view class="page-header">
+    <view class="kicker">REVIEW</view>
+    <text class="page-title">发起复盘</text>
+  </view>
+
+  <view class="decision-summary" wx:if="{{decision}}">
+    <text class="summary-title">{{decision.title}}</text>
+    <text class="summary-desc" wx:if="{{decision.description}}">{{decision.description}}</text>
+  </view>
+
+  <view class="divider"></view>
+
+  <text class="form-label">复盘结论 *</text>
+  <view class="result-group">
+    <view class="result-item {{form.result === '假设推翻' ? 'result-overturned' : ''}}" data-value="假设推翻" bindtap="onResultChange">假设推翻</view>
+    <view class="result-item {{form.result === '假设成立' ? 'result-confirmed' : ''}}" data-value="假设成立" bindtap="onResultChange">假设成立</view>
+    <view class="result-item {{form.result === '部分成立' ? 'result-partial' : ''}}" data-value="部分成立" bindtap="onResultChange">部分成立</view>
+  </view>
+
+  <text class="form-label">决策质量评分</text>
+  <view class="score-wrap">
+    <slider value="{{form.quality_score}}" min="0" max="100" activeColor="#173F8F" backgroundColor="#E4E0D7" block-size="20" bindchange="onScoreChange" />
+    <text class="score-value">{{form.quality_score}} 分</text>
+  </view>
+
+  <text class="form-label">经验教训</text>
+  <textarea class="form-textarea" value="{{form.lessons}}" placeholder="从这次决策中学到了什么" data-field="lessons" bindinput="onInput" maxlength="500" />
+
+  <text class="form-label">后续行动</text>
+  <textarea class="form-textarea" value="{{form.next_steps}}" placeholder="接下来需要做什么" data-field="next_steps" bindinput="onInput" maxlength="500" />
+
+  <view class="btn-primary" bindtap="onSubmit">完成复盘</view>
+</scroll-view>

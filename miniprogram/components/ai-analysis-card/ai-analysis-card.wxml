@@ -1,0 +1,33 @@
+<view class="ai-card">
+  <view class="ai-header">
+    <text class="ai-badge">AI 分析结果</text>
+    <text class="ai-score" wx:if="{{analysis.quality_score}}">{{analysis.quality_score}} 分</text>
+  </view>
+  <view class="ai-summary" wx:if="{{analysis.summary}}"><text>{{analysis.summary}}</text></view>
+  <view class="ai-section" wx:if="{{analysis.assumptions_analysis && analysis.assumptions_analysis.length > 0}}">
+    <text class="section-title">假设分析</text>
+    <view class="assume-item" wx:for="{{analysis.assumptions_analysis}}" wx:key="index">
+      <text class="assume-text">{{item.assumption}}</text>
+      <view class="assume-meta">
+        <text class="risk-tag risk-{{item.risk}}">{{item.risk}}风险</text>
+        <text class="assume-suggestion">{{item.suggestion}}</text>
+      </view>
+    </view>
+  </view>
+  <view class="ai-section" wx:if="{{analysis.alternatives_comparison && analysis.alternatives_comparison.length > 0}}">
+    <text class="section-title">方案对比</text>
+    <view class="alt-item" wx:for="{{analysis.alternatives_comparison}}" wx:key="index">
+      <view class="alt-header">
+        <text class="alt-name">{{item.option}}</text>
+        <text class="alt-score" wx:if="{{item.score}}">{{item.score}}</text>
+      </view>
+      <text class="alt-pros" wx:if="{{item.pros}}">+ {{item.pros}}</text>
+      <text class="alt-cons" wx:if="{{item.cons}}">- {{item.cons}}</text>
+    </view>
+  </view>
+  <view class="ai-section" wx:if="{{analysis.risk_assessment}}">
+    <text class="section-title">风险评估</text>
+    <view class="risk-level"><text>综合风险: </text><text class="risk-tag risk-{{analysis.risk_assessment.overall_risk}}">{{analysis.risk_assessment.overall_risk}}</text></view>
+    <view wx:if="{{analysis.risk_assessment.key_risks}}"><text class="risk-item" wx:for="{{analysis.risk_assessment.key_risks}}" wx:key="index">• {{item}}</text></view>
+  </view>
+</view>

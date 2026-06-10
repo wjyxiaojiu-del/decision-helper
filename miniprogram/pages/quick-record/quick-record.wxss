@@ -1,0 +1,16 @@
+.quick-page { padding: 32rpx; padding-bottom: 180rpx; }
+.form-label { font-size: 26rpx; font-weight: 600; color: #171717; margin: 24rpx 0 12rpx; display: block; }
+.form-input {
+  width: 100%; background: #FFFFFF; border: 1rpx solid #E4E0D7;
+  border-radius: 12rpx; padding: 20rpx; font-size: 28rpx; box-sizing: border-box;
+}
+.form-textarea {
+  width: 100%; background: #FFFFFF; border: 1rpx solid #E4E0D7;
+  border-radius: 12rpx; padding: 20rpx; font-size: 28rpx;
+  min-height: 200rpx; box-sizing: border-box;
+}
+.btn-primary {
+  margin-top: 48rpx; text-align: center; padding: 24rpx;
+  border-radius: 16rpx; background: #173F8F; color: #FFFFFF;
+  font-size: 28rpx; font-weight: 600;
+}

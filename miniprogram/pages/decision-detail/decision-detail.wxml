@@ -1,0 +1,74 @@
+<scroll-view scroll-y class="detail-page" wx:if="{{decision}}">
+  <view class="detail-header">
+    <view class="detail-meta">
+      <view class="sev-tag" style="background:{{sevColors.bg}};color:{{sevColors.text}}">{{decision.severity}}</view>
+      <view class="status-dot" style="background:{{statusColor}}"></view>
+      <text class="status-text" style="color:{{statusColor}}">{{decision.status}}</text>
+      <text class="detail-date">{{formattedDate}}</text>
+    </view>
+    <text class="detail-title">{{decision.title}}</text>
+  </view>
+
+  <view class="detail-section" wx:if="{{decision.description}}">
+    <text class="section-title">决策描述</text>
+    <text class="section-content">{{decision.description}}</text>
+  </view>
+
+  <view class="detail-section" wx:if="{{decision.assumptions && decision.assumptions.length > 0}}">
+    <text class="section-title">相关假设</text>
+    <view class="list-item" wx:for="{{decision.assumptions}}" wx:key="index">
+      <text class="list-bullet">•</text>
+      <text>{{item}}</text>
+    </view>
+  </view>
+
+  <view class="detail-section" wx:if="{{decision.alternatives && decision.alternatives.length > 0}}">
+    <text class="section-title">备选方案</text>
+    <view class="list-item" wx:for="{{decision.alternatives}}" wx:key="index">
+      <text class="list-bullet">•</text>
+      <text>{{item}}</text>
+    </view>
+  </view>
+
+  <view class="detail-section" wx:if="{{decision.analysis}}">
+    <text class="section-title">分析过程</text>
+    <text class="section-content">{{decision.analysis}}</text>
+  </view>
+
+  <view class="detail-section" wx:if="{{decision.ai_analysis}}">
+    <text class="section-title">AI 分析结果</text>
+    <ai-analysis-card analysis="{{decision.ai_analysis}}" />
+  </view>
+
+  <view class="detail-section" wx:if="{{dissents.length > 0}}">
+    <text class="section-title">保留意见</text>
+    <view class="dissent-item" wx:for="{{dissents}}" wx:key="id">
+      <text class="dissent-content">{{item.content}}</text>
+      <view class="dissent-meta">
+        <text wx:if="{{item.author}}">{{item.author}}</text>
+        <text wx:if="{{item.adopted}}" class="adopted-tag">已采纳</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="detail-info">
+    <view class="info-item" wx:if="{{decision.owner}}">
+      <text class="info-label">负责人</text>
+      <text class="info-value">{{decision.owner}}</text>
+    </view>
+    <view class="info-item" wx:if="{{formattedReviewDate}}">
+      <text class="info-label">复盘日期</text>
+      <text class="info-value">{{formattedReviewDate}}</text>
+    </view>
+    <view class="info-item" wx:if="{{decision.quality_score > 0}}">
+      <text class="info-label">质量分</text>
+      <text class="info-value score">{{decision.quality_score}}</text>
+    </view>
+  </view>
+
+  <view class="detail-actions">
+    <view wx:if="{{decision.status === '草稿'}}" class="btn-primary" bindtap="onEstablish">确立决策</view>
+    <view wx:if="{{decision.status === '已确立'}}" class="btn-primary" bindtap="onStartReview">发起复盘</view>
+    <view wx:if="{{decision.status === '已复盘'}}" class="btn-outline" bindtap="onArchive">归档</view>
+  </view>
+</scroll-view>

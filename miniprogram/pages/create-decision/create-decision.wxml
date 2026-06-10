@@ -1,0 +1,22 @@
+<scroll-view scroll-y class="form-page">
+  <view class="page-header"><view class="kicker">CREATE DECISION</view><text class="page-title">完整创建</text></view>
+  <view class="divider"></view>
+  <form-section label="决策标题" required><input class="form-input" value="{{form.title}}" placeholder="输入决策标题" data-field="title" bindinput="onInput" /></form-section>
+  <form-section label="决策描述"><textarea class="form-textarea" value="{{form.description}}" placeholder="描述决策背景和内容" data-field="description" bindinput="onInput" maxlength="500" /></form-section>
+  <form-section label="重要程度">
+    <view class="severity-group">
+      <view class="severity-item {{form.severity === '重大' ? 'severity-major' : ''}}" data-value="重大" bindtap="onSeverityChange">重大</view>
+      <view class="severity-item {{form.severity === '重要' ? 'severity-important' : ''}}" data-value="重要" bindtap="onSeverityChange">重要</view>
+      <view class="severity-item {{form.severity === '一般' ? 'severity-normal' : ''}}" data-value="一般" bindtap="onSeverityChange">一般</view>
+    </view>
+  </form-section>
+  <form-section label="相关假设"><multi-input items="{{form.assumptions}}" placeholder="输入假设" bind:change="onAssumptionsChange" /></form-section>
+  <form-section label="备选方案"><multi-input items="{{form.alternatives}}" placeholder="输入备选方案" bind:change="onAlternativesChange" /></form-section>
+  <form-section label="分析过程"><textarea class="form-textarea" value="{{form.analysis}}" placeholder="描述分析过程" data-field="analysis" bindinput="onInput" maxlength="1000" /></form-section>
+  <form-section label="负责人"><input class="form-input" value="{{form.owner}}" placeholder="负责人姓名" data-field="owner" bindinput="onInput" /></form-section>
+  <form-section label="复盘日期"><picker mode="date" value="{{form.review_date}}" bindchange="onDateChange"><view class="form-picker">{{form.review_date || '选择复盘日期'}}</view></picker></form-section>
+  <view class="form-actions">
+    <view class="btn-outline" bindtap="onSaveDraft">保存草稿</view>
+    <view class="btn-primary" bindtap="onEstablish">确立决策</view>
+  </view>
+</scroll-view>

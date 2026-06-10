@@ -1,0 +1,31 @@
+<view class="page-container">
+  <view class="page-header">
+    <view class="kicker">REVIEW DASHBOARD</view>
+    <text class="page-title">待复盘仪表盘</text>
+    <text class="page-subtitle">追踪所有已确立决策的复盘到期状态</text>
+  </view>
+  <view class="divider"></view>
+  <view class="stat-row">
+    <stat-card value="{{total}}" label="跟踪总数" color="#173F8F" />
+    <stat-card value="{{overdue.length}}" label="已逾期" color="#A93A3A" />
+    <stat-card value="{{upcoming.length}}" label="7日到期" color="#B97A10" />
+  </view>
+  <view wx:if="{{overdue.length > 0}}" class="section">
+    <text class="section-title" style="color:#A93A3A">已逾期</text>
+    <review-card wx:for="{{overdue}}" wx:key="id" decision="{{item}}" bind:tap="onReviewTap" />
+  </view>
+  <view wx:if="{{upcoming.length > 0}}" class="section">
+    <text class="section-title" style="color:#B97A10">即将到期</text>
+    <review-card wx:for="{{upcoming}}" wx:key="id" decision="{{item}}" bind:tap="onReviewTap" />
+  </view>
+  <view wx:if="{{pending.length > 0}}" class="section">
+    <text class="section-title">待复盘</text>
+    <review-card wx:for="{{pending}}" wx:key="id" decision="{{item}}" bind:tap="onReviewTap" />
+  </view>
+  <view wx:if="{{total === 0}}" class="empty-state">
+    <view class="empty-icon-wrap"><text class="empty-icon-text">⏳</text></view>
+    <text class="empty-title">暂无待复盘决策</text>
+    <text class="empty-desc">确立决策并设置复盘日期后，将在此追踪</text>
+  </view>
+</view>
+<fab-button />

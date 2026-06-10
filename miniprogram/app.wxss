@@ -1,0 +1,23 @@
+page {
+  background-color: #F7F5EF;
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  font-size: 28rpx;
+  color: #171717;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+.kicker {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  letter-spacing: 0.12em;
+  font-size: 22rpx;
+  color: #565960;
+  text-transform: uppercase;
+}
+.page-container { padding: 0 32rpx; padding-bottom: 180rpx; }
+.page-header { padding-top: 40rpx; margin-bottom: 32rpx; }
+.page-title { font-size: 48rpx; font-weight: 700; color: #171717; line-height: 1.2; margin-top: 12rpx; }
+.page-subtitle { font-size: 28rpx; color: #565960; margin-top: 8rpx; line-height: 1.5; }
+.divider { height: 1rpx; background: #E4E0D7; margin: 24rpx 0; }
+.empty-state { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 120rpx 0; }
+.empty-state .empty-title { font-size: 30rpx; font-weight: 600; color: #171717; margin-bottom: 12rpx; }
+.empty-state .empty-desc { font-size: 26rpx; color: #8A8D91; text-align: center; padding: 0 60rpx; }

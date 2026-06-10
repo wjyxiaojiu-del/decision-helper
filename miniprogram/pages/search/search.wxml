@@ -1,0 +1,23 @@
+<view class="page-container">
+  <view class="search-bar">
+    <view class="search-input-wrap">
+      <text class="search-icon">⌕</text>
+      <input class="search-input" placeholder="搜索决策标题、描述或负责人" value="{{keyword}}" bindinput="onInput" confirm-type="search" />
+      <text wx:if="{{keyword}}" class="search-clear" bindtap="onClear">×</text>
+    </view>
+  </view>
+  <view class="decision-list">
+    <decision-card wx:for="{{decisions}}" wx:key="id" decision="{{item}}" bind:tap="onCardTap" />
+  </view>
+  <view wx:if="{{searched && decisions.length === 0 && !loading}}" class="empty-state">
+    <text class="empty-title">未找到相关决策</text>
+    <text class="empty-desc">尝试使用不同的关键词搜索</text>
+  </view>
+  <view wx:if="{{!searched}}" class="empty-state">
+    <view class="empty-icon-wrap"><text class="empty-icon-text">🔍</text></view>
+    <text class="empty-title">搜索决策</text>
+    <text class="empty-desc">输入关键词搜索决策标题、描述或负责人</text>
+  </view>
+  <view wx:if="{{loading}}" class="loading-tip"><text>搜索中...</text></view>
+</view>
+<fab-button />

@@ -1,0 +1,19 @@
+<scroll-view scroll-y class="quick-page">
+  <view class="page-header">
+    <view class="kicker">QUICK RECORD</view>
+    <text class="page-title">快速记录</text>
+    <text class="page-subtitle">最简方式记录一个决策</text>
+  </view>
+  <view class="divider"></view>
+
+  <text class="form-label">决策标题 *</text>
+  <input class="form-input" value="{{title}}" placeholder="输入决策标题" data-field="title" bindinput="onInput" />
+
+  <text class="form-label">决策描述</text>
+  <textarea class="form-textarea" value="{{description}}" placeholder="简要描述决策内容" data-field="description" bindinput="onInput" maxlength="500" />
+
+  <text class="form-label">负责人</text>
+  <input class="form-input" value="{{owner}}" placeholder="负责人姓名（可选）" data-field="owner" bindinput="onInput" />
+
+  <view class="btn-primary" bindtap="onRecord">记录</view>
+</scroll-view>

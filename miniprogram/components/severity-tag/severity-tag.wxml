@@ -1,0 +1,1 @@
+<view class="tag" style="background:{{colors[level].bg}};color:{{colors[level].text}}">{{level}}</view>

@@ -1,0 +1,12 @@
+<view class="multi-input">
+  <view class="tags">
+    <view class="tag" wx:for="{{items}}" wx:key="index">
+      <text>{{item}}</text>
+      <text class="tag-remove" data-index="{{index}}" catchtap="removeItem">×</text>
+    </view>
+  </view>
+  <view class="input-row">
+    <input class="input" value="{{inputValue}}" placeholder="{{placeholder}}" bindinput="onInput" bindconfirm="addItem" />
+    <view class="add-btn" bindtap="addItem">添加</view>
+  </view>
+</view>

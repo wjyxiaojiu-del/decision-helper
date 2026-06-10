@@ -1,0 +1,4 @@
+<view class="tip-card" style="border-left-color:{{colors[type]}};background:{{bgColors[type]}}">
+  <text class="tip-title" style="color:{{colors[type]}}">{{title}}</text>
+  <text class="tip-desc">{{description}}</text>
+</view>

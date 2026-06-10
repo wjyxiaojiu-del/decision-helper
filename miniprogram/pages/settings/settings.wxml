@@ -1,0 +1,22 @@
+<view class="page-container">
+  <view class="page-header">
+    <view class="kicker">SETTINGS</view>
+    <text class="page-title">设置</text>
+    <text class="page-subtitle">配置服务器连接</text>
+  </view>
+  <view class="divider"></view>
+  <view class="setting-group">
+    <text class="setting-label">服务器地址</text>
+    <view class="setting-input-wrap"><input class="setting-input" value="{{serverUrl}}" placeholder="http://localhost:3000" bindinput="onInput" /></view>
+    <view class="setting-btn" bindtap="onSave">保存</view>
+  </view>
+  <view class="setting-group">
+    <text class="setting-label">缓存管理</text>
+    <view class="setting-btn outline" bindtap="onClearCache">清除本地缓存</view>
+  </view>
+  <view class="setting-group">
+    <text class="setting-label">版本</text>
+    <text class="setting-value">v{{version}}</text>
+  </view>
+</view>
+<fab-button />

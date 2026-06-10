@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "决策洞察",
+  "usingComponents": {
+    "stat-card": "/components/stat-card/stat-card",
+    "insight-tip-card": "/components/insight-tip-card/insight-tip-card",
+    "fab-button": "/components/fab-button/fab-button"
+  }
+}

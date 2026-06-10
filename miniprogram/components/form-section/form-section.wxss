@@ -1,0 +1,5 @@
+.form-section { margin-bottom: 32rpx; }
+.form-label { font-size: 26rpx; font-weight: 600; color: #171717; margin-bottom: 16rpx; }
+.required { color: #A93A3A; margin-left: 4rpx; }
+.form-content { margin-bottom: 16rpx; }
+.form-divider { height: 1rpx; background: #E4E0D7; }

@@ -1,0 +1,24 @@
+.ai-page { padding: 32rpx; padding-bottom: 180rpx; }
+.step-bar { display: flex; align-items: center; justify-content: center; margin: 20rpx 0; }
+.step { padding: 8rpx 20rpx; font-size: 22rpx; color: #8A8D91; font-family: ui-monospace, monospace; letter-spacing: 0.06em; }
+.step-active { color: #173F8F; font-weight: 600; }
+.step-line { width: 48rpx; height: 2rpx; background: #E4E0D7; }
+.step-line-active { background: #173F8F; }
+.step-content { margin-top: 16rpx; }
+.form-label { font-size: 26rpx; font-weight: 600; color: #171717; margin: 24rpx 0 12rpx; display: block; }
+.form-input { width: 100%; background: #FFFFFF; border: 1rpx solid #E4E0D7; border-radius: 12rpx; padding: 20rpx; font-size: 28rpx; box-sizing: border-box; }
+.form-textarea { width: 100%; background: #FFFFFF; border: 1rpx solid #E4E0D7; border-radius: 12rpx; padding: 20rpx; font-size: 28rpx; min-height: 200rpx; box-sizing: border-box; }
+.form-picker { background: #FFFFFF; border: 1rpx solid #E4E0D7; border-radius: 12rpx; padding: 20rpx; font-size: 28rpx; color: #171717; }
+.analyzing { display: flex; flex-direction: column; align-items: center; padding: 80rpx 0; }
+.loading-spinner { width: 64rpx; height: 64rpx; border: 4rpx solid #E4E0D7; border-top-color: #5547D8; border-radius: 50%; animation: spin 1s linear infinite; margin-bottom: 32rpx; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.analyzing-text { font-size: 28rpx; color: #171717; font-weight: 600; margin-bottom: 8rpx; }
+.analyzing-sub { font-size: 24rpx; color: #8A8D91; }
+.severity-group { display: flex; gap: 12rpx; margin-bottom: 16rpx; }
+.severity-item { flex: 1; text-align: center; padding: 16rpx; border-radius: 12rpx; font-size: 26rpx; font-weight: 500; border: 1rpx solid #E4E0D7; background: #FFFFFF; color: #565960; }
+.severity-major-active { background: #FAEEEE; color: #A93A3A; border-color: #A93A3A; border-width: 2rpx; }
+.severity-important-active { background: #FFF7DE; color: #B97A10; border-color: #B97A10; border-width: 2rpx; }
+.severity-normal-active { background: #EEF3FF; color: #173F8F; border-color: #173F8F; border-width: 2rpx; }
+.form-actions { display: flex; gap: 16rpx; margin-top: 48rpx; }
+.btn-outline { flex: 1; text-align: center; padding: 24rpx; border-radius: 16rpx; border: 1rpx solid #E4E0D7; color: #171717; font-size: 28rpx; font-weight: 600; }
+.btn-primary { flex: 1; text-align: center; padding: 24rpx; border-radius: 16rpx; background: #173F8F; color: #FFFFFF; font-size: 28rpx; font-weight: 600; }

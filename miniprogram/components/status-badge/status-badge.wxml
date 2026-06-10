@@ -1,0 +1,4 @@
+<view class="badge">
+  <view class="dot" style="background:{{colors[status]}}"></view>
+  <text class="text" style="color:{{colors[status]}}">{{status}}</text>
+</view>

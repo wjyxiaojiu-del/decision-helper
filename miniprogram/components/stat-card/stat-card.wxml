@@ -1,0 +1,4 @@
+<view class="stat-card" style="border-top-color:{{color}}">
+  <text class="stat-value" style="color:{{color}}">{{value}}</text>
+  <text class="stat-label">{{label}}</text>
+</view>

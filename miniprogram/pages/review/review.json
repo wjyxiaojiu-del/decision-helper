@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "待复盘",
+  "enablePullDownRefresh": true,
+  "usingComponents": {
+    "stat-card": "/components/stat-card/stat-card",
+    "review-card": "/components/review-card/review-card",
+    "fab-button": "/components/fab-button/fab-button"
+  }
+}

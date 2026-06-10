@@ -1,0 +1,12 @@
+.review-card { display: flex; align-items: center; background: #FFFFFF; border: 1rpx solid #E4E0D7; border-radius: 16rpx; padding: 24rpx; margin-bottom: 16rpx; transition: transform 0.15s ease; }
+.review-card-hover { transform: scale(0.98); }
+.review-left { margin-right: 20rpx; }
+.review-severity { width: 8rpx; height: 56rpx; border-radius: 4rpx; }
+.review-body { flex: 1; }
+.review-title { font-size: 28rpx; font-weight: 600; color: #171717; display: block; margin-bottom: 6rpx; }
+.review-owner { font-size: 22rpx; color: #8A8D91; display: block; margin-bottom: 8rpx; }
+.review-meta { display: flex; align-items: center; gap: 16rpx; }
+.overdue-text { font-size: 22rpx; color: #A93A3A; font-weight: 600; }
+.days-left { font-size: 22rpx; color: #B97A10; font-weight: 500; }
+.review-date { font-size: 22rpx; color: #8A8D91; }
+.review-arrow { font-size: 36rpx; color: #8A8D91; margin-left: 12rpx; }

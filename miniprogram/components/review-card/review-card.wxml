@@ -1,0 +1,17 @@
+<view class="review-card" bindtap="onTap" hover-class="review-card-hover">
+  <view class="review-left">
+    <view class="review-severity" wx:if="{{decision.severity === '重大'}}" style="background:#A93A3A"></view>
+    <view class="review-severity" wx:elif="{{decision.severity === '重要'}}" style="background:#B97A10"></view>
+    <view class="review-severity" wx:else style="background:#173F8F"></view>
+  </view>
+  <view class="review-body">
+    <text class="review-title">{{decision.title}}</text>
+    <text class="review-owner" wx:if="{{decision.owner}}">{{decision.owner}}</text>
+    <view class="review-meta">
+      <text wx:if="{{overdueDays !== null}}" class="overdue-text">逾期 {{overdueDays}} 天</text>
+      <text wx:elif="{{daysLeft !== null}}" class="days-left">{{daysLeft === 0 ? '今日到期' : daysLeft + '天后到期'}}</text>
+      <text class="review-date">复盘: {{formattedReviewDate}}</text>
+    </view>
+  </view>
+  <view class="review-arrow">›</view>
+</view>

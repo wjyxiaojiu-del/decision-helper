@@ -1,0 +1,19 @@
+<view class="page-container">
+  <view class="page-header">
+    <view class="kicker">DECISION ANALYTICS</view>
+    <text class="page-title">决策洞察</text>
+    <text class="page-subtitle">团队决策健康度一览</text>
+  </view>
+  <view class="divider"></view>
+  <view class="stat-grid">
+    <stat-card value="{{stats.avgQualityScore}}" label="平均质量分" color="#5547D8" />
+    <stat-card value="{{stats.assumptionOverturnRate}}%" label="假设推翻率" color="#A93A3A" />
+    <stat-card value="{{stats.dissentAdoptedRate}}%" label="异议采纳率" color="#087F72" />
+    <stat-card value="{{stats.overdueCount}}" label="逾期未复盘" color="#B97A10" />
+  </view>
+  <view class="section">
+    <text class="section-title">决策建议</text>
+    <insight-tip-card wx:for="{{tips}}" wx:key="index" type="{{item.type}}" title="{{item.title}}" description="{{item.description}}" />
+  </view>
+</view>
+<fab-button />

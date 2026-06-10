@@ -1,0 +1,9 @@
+.fab-overlay { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.3); z-index: 99; }
+.fab-container { position: fixed; right: 32rpx; bottom: 160rpx; z-index: 100; display: flex; flex-direction: column; align-items: flex-end; gap: 20rpx; }
+.fab-menu { display: flex; flex-direction: column; align-items: flex-end; gap: 16rpx; animation: fabFadeIn 0.2s ease; }
+@keyframes fabFadeIn { from { opacity: 0; transform: translateY(20rpx); } to { opacity: 1; transform: translateY(0); } }
+.fab-menu-item { display: flex; align-items: center; gap: 12rpx; background: #FFFFFF; border: 1rpx solid #E4E0D7; border-radius: 40rpx; padding: 14rpx 28rpx; box-shadow: 0 4rpx 20rpx rgba(0,0,0,0.08); }
+.fab-menu-label { font-size: 26rpx; font-weight: 600; color: #171717; white-space: nowrap; }
+.fab-main { width: 100rpx; height: 100rpx; border-radius: 50%; background: #173F8F; display: flex; align-items: center; justify-content: center; box-shadow: 0 8rpx 24rpx rgba(23,63,143,0.3); transition: transform 0.2s ease; }
+.fab-main-expanded { transform: rotate(45deg); }
+.fab-plus { color: #FFFFFF; font-size: 48rpx; font-weight: 300; line-height: 1; }

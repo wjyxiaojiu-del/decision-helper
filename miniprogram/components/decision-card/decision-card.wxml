@@ -1,0 +1,21 @@
+<view class="card" bindtap="onTap" hover-class="card-hover">
+  <view class="card-accent" style="background:{{statusColor}}"></view>
+  <view class="card-body">
+    <view class="card-header">
+      <view class="card-tags">
+        <view class="sev-tag" style="background:{{sevColors.bg}};color:{{sevColors.text}}">{{decision.severity}}</view>
+        <view class="status-dot" style="background:{{statusColor}}"></view>
+        <text class="status-text" style="color:{{statusColor}}">{{decision.status}}</text>
+      </view>
+      <text class="card-date">{{formattedDate}}</text>
+    </view>
+    <text class="card-title">{{decision.title}}</text>
+    <text class="card-desc" wx:if="{{decision.description}}">{{decision.description}}</text>
+    <view class="card-footer">
+      <text class="card-owner" wx:if="{{decision.owner}}">{{decision.owner}}</text>
+      <view wx:if="{{overdueDays !== null}}" class="overdue-tag">逾期 {{overdueDays}} 天</view>
+      <view wx:elif="{{formattedReviewDate}}" class="review-date">复盘: {{formattedReviewDate}}</view>
+      <view wx:if="{{decision.quality_score > 0}}" class="quality-score">{{decision.quality_score}}</view>
+    </view>
+  </view>
+</view>

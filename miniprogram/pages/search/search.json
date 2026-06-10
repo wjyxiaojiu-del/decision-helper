@@ -1,0 +1,4 @@
+{
+  "navigationBarTitleText": "搜索",
+  "usingComponents": { "decision-card": "/components/decision-card/decision-card", "fab-button": "/components/fab-button/fab-button" }
+}

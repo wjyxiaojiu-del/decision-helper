@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "决策档案",
+  "enablePullDownRefresh": true,
+  "usingComponents": {
+    "decision-card": "/components/decision-card/decision-card",
+    "fab-button": "/components/fab-button/fab-button"
+  }
+}
